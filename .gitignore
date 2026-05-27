@@ -1,0 +1,20 @@
+# Local archive — old LaTeX, PDFs, cover letters, R project files
+archive/
+
+# macOS
+.DS_Store
+
+# LaTeX build artifacts (if any .tex files are ever added at root)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+
+# R project files
+*.Rproj
+.Rhistory
+.Rproj.user/
