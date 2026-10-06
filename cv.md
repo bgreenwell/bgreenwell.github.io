@@ -57,6 +57,7 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 
 ## Journal Articles
 
+- Greenwell, B.M. *(under review)*. "Random Triangles on Concentric Circles." [arXiv:2608.06591](https://arxiv.org/abs/2608.06591)
 - Greenwell, B.M. *(under review)*. "Fitting Explainable Boosting Machines in R with the ebm Package." *The R Journal.*
 - Zhu, X., Lin, Z., Liu, D., and Greenwell, B.M. (2025). "SurrogateRsq: An R Package for Categorical Data Goodness-of-Fit Analysis Using the Surrogate R²." *The New England Journal of Statistics in Data Science*, 3(1), 94–105. [DOI](https://doi.org/10.51387/24-NEJSDS67)
 - Greenwell, B.M., Dahlmann, A., and Dhoble, S. (2023). "Explainable Boosting Machines with Sparsity: Maintaining Explainability in High-Dimensional Settings." [arXiv:2311.07452](https://arxiv.org/abs/2311.07452)

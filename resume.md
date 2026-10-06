@@ -46,6 +46,7 @@ Statistical analysis of observational medical data; developed and published R pa
 
 ## Selected Publications
 
+- Greenwell, B.M. *(under review)*. "Random Triangles on Concentric Circles." [arXiv:2608.06591](https://arxiv.org/abs/2608.06591)
 - Greenwell, B.M. *(under review)*. "Fitting Explainable Boosting Machines in R with the ebm Package." *The R Journal.*
 - Zhu, X., Lin, Z., Liu, D., and Greenwell, B.M. (2025). "SurrogateRsq: An R Package for Categorical Data Goodness-of-Fit Analysis." *New England Journal of Statistics in Data Science*, 3(1).
 - Greenwell, B.M., McCarthy, A.J., Boehmke, B.C., and Liu, D. (2020). "Variable Importance Plots: An Introduction to the vip Package." *The R Journal*, 12(1), 343–366.
