@@ -1,0 +1,54 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      # Runs before Jekyll, which copies the PDFs into the site as static files.
+      # sed drops the horizontal rules; pandoc drops the raw HTML button.
+      - name: Build PDFs
+        run: |
+          set -o pipefail
+          for f in cv resume; do
+            sed '/^---$/d' "$f.md" | docker run --rm -i --user "$(id -u):$(id -g)" \
+              -v "$PWD:/data" pandoc/latex:3.14 -f gfm+smart \
+              --pdf-engine=xelatex -V geometry:margin=0.9in -V fontsize=10pt \
+              -V colorlinks=true -o "$f.pdf"
+          done
+
+      - name: Build site
+        uses: actions/jekyll-build-pages@v1
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

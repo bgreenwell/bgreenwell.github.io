@@ -4,13 +4,17 @@
 
 greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https://github.com/bgreenwell)
 
+<p class="download"><a class="btn" href="https://bgreenwell.github.io/resume.pdf" download="greenwell-resume.pdf">Download PDF</a></p>
+
 ---
 
 ## Experience
 
 ### Director, Data Science — 84.51° / Kroger, Cincinnati, OH (2022–present)
 
-> [TODO: 2–3 bullets — e.g., scope of team, strategic initiatives, key outcomes as Director of AI/ML Patterns]
+- **Responsible AI and Governance** (2026–present): Lead responsible AI policy and standards, model and use-case review, evaluation tooling, and training and advising
+- **AI Patterns** (2025–2026): Led the team building best-practice patterns and tools for AI/ML applications; drove adoption by technical users across the Kroger enterprise
+- **ML Enablement** (2022–2024): Led training, internal libraries, ML platform and MLOps adoption, and consulting on best practices
 
 ### Lead Data Scientist — 84.51° / Kroger, Cincinnati, OH (2018–2022)
 
@@ -58,6 +62,8 @@ Statistical analysis of observational medical data; developed and published R pa
 
 ## Open Source
 
+### R Packages
+
 | Package | Description |
 |---|---|
 | [fastshap](https://CRAN.R-project.org/package=fastshap) | Fast approximate Shapley values in R (C++/Rcpp) |
@@ -65,10 +71,20 @@ Statistical analysis of observational medical data; developed and published R pa
 | [vip](https://CRAN.R-project.org/package=vip) | Variable importance plots; adopted by the tidymodels ecosystem |
 | [pdp](https://CRAN.R-project.org/package=pdp) | Partial dependence plots; CRAN Machine Learning task view |
 
+### Rust and Go Tools
+
+| Project | Language | Description |
+|---|---|---|
+| [doxx](https://github.com/bgreenwell/doxx) | Rust | Terminal viewer for .docx files (3,700+ GitHub stars) |
+| [lstr](https://github.com/bgreenwell/lstr) | Rust | Minimalist directory tree viewer (1,500+ GitHub stars) |
+| [xleak](https://github.com/bgreenwell/xleak) | Rust | Terminal viewer for Excel files (1,500+ GitHub stars) |
+| [git-ego](https://github.com/bgreenwell/git-ego) | Go | Git identity and profile manager (100+ GitHub stars) |
+| [jotdown-rs](https://github.com/bgreenwell/jotdown-rs) | Rust | Git-friendly command-line note taking |
+
 ---
 
 ## Skills
 
-**Languages & Tools:** R · Python · Spark · SQL  
+**Languages & Tools:** R · Python · Rust · Go · Spark · SQL  
 **Methods:** Machine Learning · Interpretable/Explainable AI · Statistical Modeling · Gradient Boosting · Bayesian Inference  
 **Leadership:** Team Building · Cross-functional Collaboration · ML Platform Strategy · Technical Training

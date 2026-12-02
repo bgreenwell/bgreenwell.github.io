@@ -1,0 +1,26 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.btn,
+.btn:hover,
+.btn:focus {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 5px;
+  background: #267CB9;
+  color: #fff;
+  font-weight: 700;
+}
+
+.btn:hover,
+.btn:focus {
+  background: #069;
+}
+
+@media print {
+  .download {
+    display: none;
+  }
+}
