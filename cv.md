@@ -31,7 +31,7 @@ greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https:/
 
 ### Adjunct Instructor — University of Cincinnati, Carl H. Linder College of Business (2018–present)
 
-Graduate-level statistics: Applied Linear Regression (BANA 7052), Advanced Statistical Modeling (BANA 7042).
+Graduate-level statistics: Applied Linear Regression (BANA 7052), Advanced Statistical Modeling (BANA 7042). Programming: Application Development with Artificial Intelligence (IS 4010).
 
 ### Adjunct Professor — Wright State University, Dept. of Mathematics and Statistics, Dayton, OH (2017–2022)
 
@@ -53,6 +53,7 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 
 ## Books
 
+- Greenwell, B.M. *(in progress)*. *[Rust for R Programmers](https://github.com/bgreenwell/rust4r).*
 - Greenwell, B.M. and Liu, D. *(in progress)*. *Discrete Data Analysis for Business Analytics.* Chapman & Hall/CRC Data Science Series.
 - Greenwell, B.M. (2022). *[Tree-Based Methods for Statistical Learning in R](https://www.routledge.com/Tree-Based-Methods-for-Statistical-Learning-in-R/Greenwell/p/book/9780367532468).* Chapman & Hall/CRC Data Science Series.
 - Boehmke, B.C. and Greenwell, B.M. (2019). *[Hands-On Machine Learning with R](https://www.crcpress.com/Hands-On-Machine-Learning-with-R/Boehmke-Greenwell/p/book/9781138495685).* Chapman & Hall/CRC The R Series.
@@ -128,6 +129,7 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 
 | Course | Title | Institution | Years |
 |---|---|---|---|
+| IS 4010 | Application Development with Artificial Intelligence | University of Cincinnati | 2025– |
 | BANA 7042 | Advanced Statistical Modeling | University of Cincinnati | 2022– |
 | BANA 7052 | Applied Linear Regression | University of Cincinnati | 2018– |
 | STT 7140 | Environmental Statistics | Wright State University | 2018 |

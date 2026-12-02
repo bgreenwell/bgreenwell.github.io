@@ -32,7 +32,7 @@ jobs:
           for f in cv resume; do
             sed '/^---$/d' "$f.md" | docker run --rm -i --user "$(id -u):$(id -g)" \
               -v "$PWD:/data" pandoc/latex:3.14 -f gfm+smart \
-              --pdf-engine=xelatex -V geometry:margin=0.9in -V fontsize=10pt \
+              --pdf-engine=xelatex -V geometry:margin=0.85in -V fontsize=10pt \
               -V colorlinks=true -o "$f.pdf"
           done
 

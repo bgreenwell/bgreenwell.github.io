@@ -24,7 +24,7 @@ greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https:/
 
 ### Adjunct Instructor — University of Cincinnati, Linder College of Business (2018–present)
 
-Teach graduate-level data science: Applied Linear Regression (BANA 7052), Advanced Statistical Modeling (BANA 7042).
+Teach graduate-level data science: Applied Linear Regression (BANA 7052), Advanced Statistical Modeling (BANA 7042). Also teach Application Development with Artificial Intelligence (IS 4010).
 
 ### Data Scientist — Wright-Patterson AFB / USAF School of Aerospace Medicine (2015–2017)
 
@@ -42,6 +42,7 @@ Statistical analysis of observational medical data; developed and published R pa
 
 ## Books
 
+- Greenwell, B.M. *(in progress)*. *[Rust for R Programmers](https://github.com/bgreenwell/rust4r).*
 - Greenwell, B.M. and Liu, D. *(in progress)*. *Discrete Data Analysis for Business Analytics.* Chapman & Hall/CRC.
 - Greenwell, B.M. (2022). *[Tree-Based Methods for Statistical Learning in R](https://www.routledge.com/Tree-Based-Methods-for-Statistical-Learning-in-R/Greenwell/p/book/9780367532468).* Chapman & Hall/CRC.
 - Boehmke, B.C. and Greenwell, B.M. (2019). *[Hands-On Machine Learning with R](https://www.crcpress.com/Hands-On-Machine-Learning-with-R/Boehmke-Greenwell/p/book/9781138495685).* Chapman & Hall/CRC.
