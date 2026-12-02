@@ -24,7 +24,7 @@ greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https:/
 
 ### Adjunct Instructor — University of Cincinnati, Linder College of Business (2018–present)
 
-Teach graduate-level data science: Applied Linear Regression (BANA 7052), Advanced Statistical Modeling (BANA 7042). Also teach Application Development with Artificial Intelligence (IS 4010).
+Teach graduate-level data science: Statistical Computing (BANA 6043), Data Analysis (BANA 7011), Decision Modeling (BANA 7012), Advanced Statistical Modeling (BANA 7042), Applied Linear Regression (BANA 7052). Also teach Application Development with Artificial Intelligence (IS 4010).
 
 ### Data Scientist — Wright-Patterson AFB / USAF School of Aerospace Medicine (2015–2017)
 

@@ -31,7 +31,7 @@ greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https:/
 
 ### Adjunct Instructor — University of Cincinnati, Carl H. Linder College of Business (2018–present)
 
-Graduate-level statistics: Applied Linear Regression (BANA 7052), Advanced Statistical Modeling (BANA 7042). Programming: Application Development with Artificial Intelligence (IS 4010).
+Graduate-level statistics and analytics: Statistical Computing (BANA 6043), Data Analysis (BANA 7011), Decision Modeling (BANA 7012), Advanced Statistical Modeling (BANA 7042), Applied Linear Regression (BANA 7052). Programming: Application Development with Artificial Intelligence (IS 4010).
 
 ### Adjunct Professor — Wright State University, Dept. of Mathematics and Statistics, Dayton, OH (2017–2022)
 
@@ -127,31 +127,38 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 
 ## Teaching
 
-| Course | Title | Institution | Years |
-|---|---|---|---|
-| IS 4010 | Application Development with Artificial Intelligence | University of Cincinnati | 2025– |
-| BANA 7042 | Advanced Statistical Modeling | University of Cincinnati | 2022– |
-| BANA 7052 | Applied Linear Regression | University of Cincinnati | 2018– |
-| STT 7140 | Environmental Statistics | Wright State University | 2018 |
-| STT 6300 | Biostatistics | Wright State University | 2017 |
-| STAT 645a | Bayesian Inference | Air Force Institute of Technology | 2014 |
+| Course | Title | Institution |
+|---|---|---|
+| IS 4010 | Application Development with Artificial Intelligence | University of Cincinnati |
+| BANA 6043 | Statistical Computing | University of Cincinnati |
+| BANA 7011 | Data Analysis | University of Cincinnati |
+| BANA 7012 | Decision Modeling | University of Cincinnati |
+| BANA 7042 | Advanced Statistical Modeling | University of Cincinnati |
+| BANA 7052 | Applied Linear Regression | University of Cincinnati |
+| STT 7140 | Environmental Statistics | Wright State University |
+| STT 6300 | Biostatistics | Wright State University |
+| STAT 645a | Bayesian Inference | Air Force Institute of Technology |
 
 ---
 
 ## Service & Professional Activities
 
-**Accreditations**
+### Accreditations
+
 - Accredited Graduate Statistician (GStat), American Statistical Association, 2014. [ASA](http://www.amstat.org/accreditation/memberlist.cfm)
 
-**Professional Organizations**
+### Professional Organizations
+
 - American Statistical Association (2012–)
 - Cincinnati/Dayton R User Group — CinDay RUG (2013–)
 
-**ASA Leadership**
+### ASA Leadership
+
 - President, Dayton Area Chapter (2014–2017)
 - Vice President, Dayton Area Chapter (2012–2014)
 
-**Peer Review**
+### Peer Review
+
 - *The R Journal*
 - *Journal of Modern Applied Statistical Methods* (JMASM)
 
