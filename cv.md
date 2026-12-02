@@ -2,6 +2,8 @@
 
 greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https://github.com/bgreenwell)
 
+<p class="download"><a class="btn" href="https://bgreenwell.github.io/cv.pdf" download="greenwell-cv.pdf">Download PDF</a></p>
+
 ---
 
 ## Education
@@ -17,7 +19,9 @@ greenwell.brandon@gmail.com · (614) 288-9450 · [github.com/bgreenwell](https:/
 
 ### Director, Data Science — 84.51° / Kroger, Cincinnati, OH (2022–present)
 
-> [TODO: 2–3 bullets describing the Director role — technical scope, team, strategic impact]
+- **Responsible AI and Governance** (2026–present): Lead the team that sets responsible AI policy and standards, reviews models and use cases for risk, builds evaluation tooling, and trains and advises teams and leaders
+- **AI Patterns** (2025–2026): Led the team that designed and developed best-practice patterns and tools for AI/ML applications; built foundational tooling and reusable patterns, and drove adoption by technical users across the Kroger enterprise
+- **ML Enablement** (2022–2024): Led the team that trained data scientists, built and maintained internal libraries, supported ML platform and MLOps adoption, and advised project teams on best practices
 
 ### Lead Data Scientist — 84.51° / Kroger, Cincinnati, OH (2018–2022)
 
@@ -76,6 +80,8 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 
 ## Software
 
+### R Packages
+
 | Package | Since | Role | Description |
 |---|---|---|---|
 | [fastshap](https://CRAN.R-project.org/package=fastshap) | 2019 | Author/maintainer | Fast approximate Shapley values in R via C++/Rcpp |
@@ -86,6 +92,16 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 | [bpa](https://CRAN.R-project.org/package=bpa) | 2016 | Author/maintainer | Basic pattern analysis for data cleaning |
 | [ramify](https://CRAN.R-project.org/package=ramify) | 2016 | Author/maintainer | Extended matrix utilities for R (Julia/MATLAB-style) |
 | [investr](https://CRAN.R-project.org/package=investr) | 2013 | Author/maintainer | Inverse estimation; CRAN task view: Chemometrics |
+
+### Rust and Go Tools
+
+| Project | Since | Language | Description |
+|---|---|---|---|
+| [doxx](https://github.com/bgreenwell/doxx) | 2025 | Rust | Terminal viewer for .docx files (3,700+ GitHub stars) |
+| [lstr](https://github.com/bgreenwell/lstr) | 2025 | Rust | Minimalist directory tree viewer (1,500+ GitHub stars) |
+| [xleak](https://github.com/bgreenwell/xleak) | 2025 | Rust | Terminal viewer for Excel files (1,500+ GitHub stars) |
+| [git-ego](https://github.com/bgreenwell/git-ego) | 2025 | Go | Git identity and profile manager (100+ GitHub stars) |
+| [jotdown-rs](https://github.com/bgreenwell/jotdown-rs) | 2025 | Rust | Git-friendly command-line note taking |
 
 ---
 
