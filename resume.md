@@ -66,10 +66,12 @@ Statistical analysis of observational medical data; developed and published R pa
 
 | Package | Description |
 |---|---|
-| [fastshap](https://CRAN.R-project.org/package=fastshap) | Fast approximate Shapley values in R (C++/Rcpp) |
-| [gbm](https://CRAN.R-project.org/package=gbm) | Maintainer of original open-source gradient boosting machine |
-| [vip](https://CRAN.R-project.org/package=vip) | Variable importance plots; adopted by the tidymodels ecosystem |
-| [pdp](https://CRAN.R-project.org/package=pdp) | Partial dependence plots; CRAN Machine Learning task view |
+| [statlingo](https://github.com/bgreenwell/statlingo) | Explain statistical output with LLMs; R and Python |
+| [ebm](https://github.com/bgreenwell/ebm) | Explainable boosting machines via Python's InterpretML |
+| [fastshap](https://github.com/bgreenwell/fastshap) | Fast approximate Shapley values in R (C++/Rcpp) |
+| [gbm](https://github.com/gbm-developers/gbm) | Former maintainer of original open-source gradient boosting machine |
+| [vip](https://github.com/bgreenwell/vip) | Variable importance plots; adopted by the tidymodels ecosystem |
+| [pdp](https://github.com/bgreenwell/pdp) | Partial dependence plots; CRAN Machine Learning task view |
 
 ### Rust and Go Tools
 

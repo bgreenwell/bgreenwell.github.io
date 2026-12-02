@@ -84,14 +84,16 @@ Proposed new methods for inverse estimation with complex data structures, nonpar
 
 | Package | Since | Role | Description |
 |---|---|---|---|
-| [fastshap](https://CRAN.R-project.org/package=fastshap) | 2019 | Author/maintainer | Fast approximate Shapley values in R via C++/Rcpp |
-| [gbm](https://CRAN.R-project.org/package=gbm) | 2018 | Maintainer | Original open-source gradient boosting machine in R |
-| [vip](https://CRAN.R-project.org/package=vip) | 2017 | Author/maintainer | Variable importance plots; used in tidymodels ecosystem |
-| [sure](https://CRAN.R-project.org/package=sure) | 2017 | Author/maintainer | Surrogate residuals and diagnostics for ordinal regression |
-| [pdp](https://CRAN.R-project.org/package=pdp) | 2016 | Author/maintainer | Partial dependence plots; CRAN task view: Machine Learning |
-| [bpa](https://CRAN.R-project.org/package=bpa) | 2016 | Author/maintainer | Basic pattern analysis for data cleaning |
-| [ramify](https://CRAN.R-project.org/package=ramify) | 2016 | Author/maintainer | Extended matrix utilities for R (Julia/MATLAB-style) |
-| [investr](https://CRAN.R-project.org/package=investr) | 2013 | Author/maintainer | Inverse estimation; CRAN task view: Chemometrics |
+| [statlingo](https://github.com/bgreenwell/statlingo) | 2025 | Author/maintainer | Explain statistical output with LLMs; R and Python |
+| [ebm](https://github.com/bgreenwell/ebm) | 2025 | Author/maintainer | Explainable boosting machines via Python's InterpretML |
+| [fastshap](https://github.com/bgreenwell/fastshap) | 2019 | Author/maintainer | Fast approximate Shapley values in R via C++/Rcpp |
+| [gbm](https://github.com/gbm-developers/gbm) | 2018 | Former maintainer | Original open-source gradient boosting machine in R |
+| [vip](https://github.com/bgreenwell/vip) | 2017 | Author/maintainer | Variable importance plots; used in tidymodels ecosystem |
+| [sure](https://github.com/bgreenwell/sure) | 2017 | Author/maintainer | Surrogate residuals and diagnostics for ordinal regression |
+| [pdp](https://github.com/bgreenwell/pdp) | 2016 | Author/maintainer | Partial dependence plots; CRAN task view: Machine Learning |
+| [bpa](https://github.com/bgreenwell/bpa) | 2016 | Author/maintainer | Basic pattern analysis for data cleaning |
+| [ramify](https://github.com/bgreenwell/ramify) | 2016 | Author/maintainer | Extended matrix utilities for R (Julia/MATLAB-style) |
+| [investr](https://github.com/bgreenwell/investr) | 2013 | Author/maintainer | Inverse estimation; CRAN task view: Chemometrics |
 
 ### Rust and Go Tools
 
