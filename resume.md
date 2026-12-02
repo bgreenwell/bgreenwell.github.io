@@ -56,7 +56,7 @@ Statistical analysis of observational medical data; developed and published R pa
 - Greenwell, B.M., McCarthy, A.J., Boehmke, B.C., and Liu, D. (2020). "Variable Importance Plots: An Introduction to the vip Package." *The R Journal*, 12(1), 343–366.
 - Greenwell, B.M. (2017). "pdp: An R Package for Constructing Partial Dependence Plots." *The R Journal*, 9(1), 421–436.
 
-*Full publication list available on [GitHub](https://github.com/bgreenwell).*
+*Full publication list available in the [CV](https://bgreenwell.github.io/cv.html#journal-articles).*
 
 ---
 
